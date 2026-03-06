@@ -6,7 +6,8 @@
     "nuxt-umbu-mcp": "dist/server.js"
   },
   "scripts": {
-    "dev": "tsx src/server.ts",
+    "dev": "tsx src/cli.ts",
+    "server": "tsx src/server.ts",
     "build": "tsc"
   },
   "dependencies": {
